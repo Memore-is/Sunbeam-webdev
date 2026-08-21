@@ -1,0 +1,203 @@
+<!--trick: type "!" and click tab for skeleton-->
+
+<!DOCTYPE html>
+<!-- Declaration: tells the browser this is a modern HTML document -->
+
+<html>
+    <!-- The entire webpage goes inside <html> -->
+
+    <head>
+        <!-- Instructions/information about the webpage -->
+
+        <meta charset="UTF-8">
+        <!-- Tells the browser to use UTF-8 character encoding -->
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!--
+            Makes the webpage work properly on different screen sizes.
+
+            width=device-width
+            = make the webpage width match the device's screen width
+
+            initial-scale=1.0
+            = start at 100% zoom
+        -->
+
+        <title>Sunbeam</title>
+        <!-- The title shown in the browser tab -->
+
+    </head>
+
+    <body>
+        <!-- Visible content goes inside <body> -->
+
+
+        <!-- HEADINGS -->
+        <h1>Hello, World!</h1>
+        <!-- Headings go from <h1> to <h6> -->
+
+
+        <!-- PARAGRAPHS -->
+        <p>
+            This is a paragraph.
+            This word is <b>bold</b>
+            and this word is <i>italic</i>.
+        </p>
+
+
+        <!-- LINKS -->
+        <a href="https://google.com" target="_blank">
+            Go to Google
+        </a>
+
+        <!--
+            href = where the link goes
+            target="_blank" = opens the link in a new tab
+        -->
+
+        <br>
+
+        <a href="index.html">
+            First Page
+        </a>
+
+        <!--
+            A relative link to another page in your website.
+        -->
+
+        <!-- IMAGES -->
+
+        <img src="images.jpeg" alt="A photo of my cat sleeping">
+
+        <!--
+            <img> is the tag for an image.
+
+            Notice that there is NO </img> closing tag.
+            <img> is a VOID ELEMENT (also called a self-closing element).
+
+            An image does not wrap around text or other content,
+            so it only needs the opening tag and its attributes.
+
+
+            src = "source"
+
+            Tells the browser which image to display.
+
+            The image can be:
+                - A file in your website's folder
+                - A full web address to an image
+
+
+            Example of a local image:
+
+            <img src="cat.jpg" alt="A photo of my cat sleeping">
+
+            Make sure the filename in src matches the actual
+            image file you added to your website.
+
+            Example:
+
+            website/
+                index.html
+                cat.jpg
+
+
+            alt = "alternative text"
+
+            A written description of the image.
+
+            It can be displayed if the image fails to load
+            and is important for accessibility.
+
+            Example:
+
+            <img src="cat.jpg" alt="A photo of my cat sleeping">
+
+
+            WORKSHOP TASK:
+            
+            1. Find/download an image.
+            2. Save it to your device.
+            3. Add the image to your GitHub Codespace.
+            4. Put the image in your website's folder.
+            5. Add it to your HTML using <img>.
+            6. Make sure the filename in src matches your image.
+        -->
+
+        <br> <!-- creates a line break. -->
+        <hr> <!-- creates a horizontal divider. -->
+
+        <!-- UNORDERED LIST -->
+        <ul>
+            <li>Milk</li>
+            <li>Eggs</li>
+            <li>Bread</li>
+        </ul>
+
+        <!--
+            <ul> = unordered list
+            <li> = list item
+        -->
+
+
+        <!-- ORDERED LIST -->
+        <ol>
+            <li>Preheat the oven</li>
+            <li>Mix the batter</li>
+            <li>Bake for 30 minutes</li>
+        </ol>
+
+        <!--
+            <ol> = ordered list
+            <li> = list item
+        -->
+
+
+        <!-- DIV -->
+        <div>
+            <!-- <div> groups content together -->
+
+            <h2>Contact Info</h2>
+
+            <p>Email: someone@example.com</p>
+            <p>Phone: 123-456-7890</p>
+
+        </div>
+
+
+        <!-- SEMANTIC HTML -->
+
+        <header>
+            <!-- Top/header section of the page -->
+
+            <h2>Sunbeam</h2>
+        </header>
+
+
+        <nav>
+            <!-- Navigation links/menu -->
+
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+
+        </nav>
+
+
+        <main>
+            <!-- Main/central content of the webpage -->
+
+            <h2>Welcome!</h2>
+
+            <p>This is the main content of the page.</p>
+
+        </main>
+
+
+        <footer>
+            <!-- Bottom/footer section of the page -->
+
+            <p>2026 Sunbeam</p>
+
+        </footer>
+    </body>
+</html>
